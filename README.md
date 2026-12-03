@@ -6,6 +6,11 @@ Documentation: https://www.dataiku.com/product/plugins/salesforce/
 
 ### Changelog
 
+**Version 2.5.1 (2026-12-03)**
+
+- Added Refresh Token Rotation to SSO presets
+- Renamed libs to avoid collisions
+
 **Version 2.5.0 (2026-11-09)**
 
 - Added Cobuild support to the Salesforce datasets and write recipe

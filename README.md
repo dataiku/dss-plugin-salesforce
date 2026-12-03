@@ -6,6 +6,10 @@ Documentation: https://www.dataiku.com/product/plugins/salesforce/
 
 ### Changelog
 
+**Version 2.5.0 (2026-11-09)**
+
+- Added Cobuild support to the Salesforce datasets and write recipe
+
 **Version 2.4.0 (2026-10-02)**
 
 - Add scopes, token and authorization endpoints overrides to the SSO preset
@@ -15,6 +19,8 @@ Documentation: https://www.dataiku.com/product/plugins/salesforce/
 - Add a new "Client Credentials Flow" preset
 - Add a new "JWT bearer Flow" preset
 - Add a new sandbox SSO preset
+- Deprecate "Username-Password" preset
+- Deprecate "JSON token" authentication method
 
 **Version 2.2.0 (2026-01-09)**
 
@@ -44,7 +50,7 @@ Documentation: https://www.dataiku.com/product/plugins/salesforce/
 * New: Support two new authentication methods: Username-Password via plugin presets and SSO (OAuth2) with per-user credentials mode
 * Fixed: Python 3 comptability
 
-If you upgrade from 1.1.0, the plugin will continue to work. However, at the first edit of the settings of a dataset, you will need to set "Authentication method =  JSON token (legacy)".
+If you upgrade from 1.1.0, the plugin will continue to work. However, at the first edit of the settings of a dataset, you will need to set "Authentication method =  JSON token (⚠️ This authentication method is to be deprecated by Salesforce)".
 
 **Version 1.1.0 (2017-12-01)**
 

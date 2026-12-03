@@ -4,6 +4,10 @@
         "description" : "A connector to get the results of a Report"
     },
 
+    "cobuild": {
+        "supported": true
+    },
+
     "readable" : true,
     "writable" : false,
 
@@ -36,11 +40,11 @@
                 },
                 {
                     "value": "basic_login",
-                    "label": "Salesforce login (deprecated)"
+                    "label": "Salesforce login (⚠️ deprecated)"
                 },
                 {
                     "value": "legacy",
-                    "label": "JSON token (legacy)"
+                    "label": "JSON token (⚠️ deprecated)"
                 }
             ],
             "mandatory": true,

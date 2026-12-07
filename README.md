@@ -10,6 +10,7 @@ Documentation: https://www.dataiku.com/product/plugins/salesforce/
 
 - Added Refresh Token Rotation to SSO presets
     - If an issue with token rotation is not fixed with this upgrade, it might be necessary to recreate the preset(s) involved.
+- Add option to deactivate pandas' columns types inference on write recipe
 - Renamed libs to avoid collisions
 
 **Version 2.5.0 (2026-11-09)**

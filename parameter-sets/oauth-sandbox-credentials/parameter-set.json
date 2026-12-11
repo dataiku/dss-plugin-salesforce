@@ -18,7 +18,8 @@
                 "type": "OAUTH2",
                 "authorizationEndpoint": "https://test.salesforce.com/services/oauth2/authorize",
                 "tokenEndpoint": "https://test.salesforce.com/services/oauth2/token",
-                "scope": "api refresh_token full"
+                "scope": "api refresh_token full",
+                "refreshTokenRotation": true
             },
             "mandatory": true
         },

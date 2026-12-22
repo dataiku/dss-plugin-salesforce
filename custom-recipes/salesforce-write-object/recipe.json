@@ -70,6 +70,22 @@
             "visibilityCondition": "model.auth_type == 'oauth'"
         },
         {
+            "name": "infer_type",
+            "label": "Inference type",
+            "type": "SELECT",
+            "selectChoices": [
+                {
+                    "value": "schema",
+                    "label": "Dataset schema"
+                },
+                {
+                    "value": "pandas",
+                    "label": "With Pandas"
+                }
+            ],
+            "defaultValue": "schema"
+        },
+        {
             "name": "oauth_sandbox",
             "label": "Salesforce Sandbox preset",
             "type": "PRESET",

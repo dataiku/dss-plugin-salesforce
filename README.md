@@ -6,6 +6,10 @@ Documentation: https://www.dataiku.com/product/plugins/salesforce/
 
 ### Changelog
 
+**Version 2.5.2 (2026-12-22)**
+
+- Add option to deactivate pandas' columns types inference on write recipe
+
 **Version 2.5.1 (2026-12-03)**
 
 - Added Refresh Token Rotation to SSO presets

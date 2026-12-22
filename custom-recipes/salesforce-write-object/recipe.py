@@ -25,12 +25,14 @@ config = get_recipe_config()
 object_name = config.get('object_name', None)
 if object_name is None:
     raise Exception("Object name has to be set")
+infer_type = config.get("infer_type", "pandas")  # if infer_type not in UI -> old version -> infer w pandas
+infer_with_pandas = infer_type == "pandas"
 
 client = SalesforceClient(config, get_plugin_config())
 
 incoming_dataset_name = get_input_names_for_role('incoming_dataset_name')
 incoming_dataset = dataiku.Dataset(incoming_dataset_name[0])
-incoming_dataset_df = incoming_dataset.get_dataframe()
+incoming_dataset_df = incoming_dataset.get_dataframe(infer_with_pandas=infer_with_pandas)
 writer = output.get_writer()
 json_dataset = json.loads(incoming_dataset_df.to_json(orient="records"))  # turning row into json would get None int to be replaced by NaN
 for salesforce_record in json_dataset:
